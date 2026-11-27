@@ -4,7 +4,7 @@ pipeline {
     environment {
         REGISTRY = "ec2-3-36-100-178.ap-northeast-2.compute.amazonaws.com"
         PROJECT  = "unn-project"
-        IMAGE    = "web04"
+        IMAGE    = "web05"
         TAG      = "${env.BUILD_NUMBER}"
     }
 
